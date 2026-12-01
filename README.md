@@ -1,4 +1,4 @@
-Misión Órbita - Sistema integrado (Avance 3)
+#Misión Órbita - Sistema integrado (Avance 3)
 Simulador de exploración espacial: preparación, autorización, ida, exploración, regreso, supervivencia, reporte e historial.
 - Estudiante: Kennya Mendez Castro
 - Curso: SOFT-01 Principios de Programación 1
